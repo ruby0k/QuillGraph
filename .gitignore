@@ -1,0 +1,34 @@
+# Secrets / environment
+.env
+.env.local
+
+# Generated content
+stories/
+logs/
+*.db
+game_saves.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling / IDE
+.idea/
+.vscode/
+.jbeval/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# uv / lock (optional: keep if you want reproducible installs)
+uv.lock
+
+# OS
+.DS_Store
+Thumbs.db
